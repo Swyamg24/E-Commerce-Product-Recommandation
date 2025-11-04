@@ -1,3 +1,8 @@
+BY 
+  - MIRZA REHAN BAIG (A3-B3-36)
+  - MOHAMMAD EJAZ MEHENDI (A3-B3-48)
+  - SWYAM GUPTA (A3-B1-03)
+
 ---
 
 # ✅ **README.md (Complete & Clean Version)**
